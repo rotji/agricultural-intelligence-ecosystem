@@ -390,3 +390,14 @@ Social channels distribute selected research and can surface potential contribut
 The existence of the two repositories, a scheduled brief or public social channels does not prove that a complete autonomous agentic platform, integrated data pipeline, social listening service or automated publishing system has been implemented. Each capability must be designed, authorised, tested and evidenced before it is described as operational.
 
 See the engineering repository's [relationship and operating guide](https://github.com/rotji/Agentic-AI-engineering/blob/main/docs/AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) for the shared learning-to-application method and maintenance rules.
+
+
+## 23. Two-repository update routing
+
+The detailed [Two-Repository Update Routing Protocol](https://github.com/rotji/Agentic-AI-engineering/blob/main/docs/TWO_REPOSITORY_UPDATE_ROUTING.md) defines which repository to update and when.
+
+For this repository, record agricultural research and evidence, commodity/entity/market records, opportunities, actions, outreach, agricultural decisions, and Agricultural Intelligence Network editorial and publication activity. Do not copy the Agentic AI Engineering curriculum or general engineering documentation here.
+
+When an engineering method is applied to agricultural work, record the operational requirements, agricultural evidence and outcome here; record only the reusable engineering method, capability, experiment and transferable lesson in Agentic AI Engineering. Cross-link the records when useful. Update both repositories for a shared governance or project-boundary decision, using distinct content rather than duplicating entire records.
+
+A routine conversation or brief, unapproved idea or temporary draft does not automatically require a commit. Update this repository when agricultural state, evidence, decisions, actions or publication records materially change.
