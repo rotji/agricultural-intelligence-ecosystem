@@ -62,6 +62,15 @@ The public-facing identity is **Agricultural Intelligence Network**. Facebook an
     └── README.md
 ```
 
+## Relationship to Agentic AI Engineering
+
+This ecosystem is the first practical application and validation domain for the cross-sector [Agentic AI Engineering](https://github.com/rotji/Agentic-AI-engineering) programme. The repositories are deliberately connected but maintain separate sources of truth:
+
+- **Agentic AI Engineering:** reusable 13-discipline curriculum, engineering methods, architecture and governance principles, capability assessments, experiments and transferable lessons.
+- **Agricultural Intelligence Ecosystem:** agriculture-specific research, sources, evidence, market observations, producer/buyer relationships, opportunities, actions, outreach, decisions and publication records.
+
+The public-facing identity is **Agricultural Intelligence Network**, initially using Facebook and LinkedIn. Its posts-first investigative publishing strategy is documented in [Public Intelligence and Distribution Strategy](docs/PUBLIC_INTELLIGENCE_AND_DISTRIBUTION_STRATEGY.md). Social channels distribute selected findings and help discover contributors; this repository remains the source of truth for agricultural evidence and operational records. Do not duplicate the engineering curriculum here or the agricultural registers in the engineering repository.
+
 ## Current implementation status
 
 This repository currently establishes the governance and documentation foundation. It is not yet a live commodity database, automated market crawler, transaction-verification service, producer registry or price API. Those capabilities must only be described as implemented after they have actually been built, connected and tested.
