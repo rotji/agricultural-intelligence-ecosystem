@@ -18,3 +18,10 @@ Material changes to project direction, architecture and operating procedures are
 - Clarified separate repository ownership: reusable engineering curriculum and principles remain in Agentic AI Engineering; agriculture-specific research, evidence and operational records remain here.
 - Clarified Agricultural Intelligence Network's Facebook and LinkedIn channels as the public publishing and audience-development layer, not a third repository or replacement for research and verification.
 - Added cross-project relationship and maturity boundaries to the master architecture.
+
+
+## 2026-11-29 — Establish two-repository update routing protocol
+
+- Linked the agricultural repository to the canonical update-routing protocol in Agentic AI Engineering.
+- Clarified that agricultural research, evidence, opportunities, actions, outreach and Agricultural Intelligence Network publishing records belong here.
+- Clarified how to record agricultural application outcomes separately from reusable engineering methods, without duplicating records.
