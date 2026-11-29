@@ -89,3 +89,5 @@ These are discoveries requiring investigation, not validated commercial opportun
 ## Change discipline
 
 Record meaningful architecture decisions and material changes. Preserve history and stable IDs. Do not silently overwrite old evidence or delete closed opportunities.
+
+**Repository update rules:** Follow the [two-repository update routing protocol](https://github.com/rotji/Agentic-AI-engineering/blob/main/docs/TWO_REPOSITORY_UPDATE_ROUTING.md) to determine when agricultural work belongs here and when a reusable engineering lesson belongs in the engineering repository.
