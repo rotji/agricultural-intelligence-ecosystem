@@ -363,3 +363,30 @@ A public post should originate from a research question, evidence-backed finding
 ### 21.4 Governance
 
 Use the separate [Public Intelligence and Distribution Strategy](PUBLIC_INTELLIGENCE_AND_DISTRIBUTION_STRATEGY.md) for channel roles, editorial integrity, audience development, publishing workflow and success measures. Do not claim accounts have been created, posts published, audiences reached or partnerships secured until there is evidence of those events.
+
+
+## 22. Relationship to Agentic AI Engineering
+
+**Status:** Active project boundary and learning relationship  
+**Reviewed:** 29 November 2026
+
+The Agricultural Intelligence Ecosystem is the first practical application and validation domain for the cross-sector [Agentic AI Engineering](https://github.com/rotji/Agentic-AI-engineering) programme. Agentic AI Engineering develops reusable engineering understanding and methods across its 13 disciplines; this repository applies relevant capabilities to agricultural research, evidence, markets, value chains, opportunities and operational decisions.
+
+### 22.1 Separate repositories and sources of truth
+
+- **Agentic AI Engineering repository:** curriculum, reusable concepts and methods, engineering architecture, governance principles, capability/tool assessments, experiments, evaluation and transferable lessons.
+- **Agricultural Intelligence Ecosystem repository:** agricultural scope, research, source and evidence records, market observations, entities and relationships, opportunities, actions, outreach, decisions and publication references.
+
+Link durable relationships across repositories. Do not duplicate the full curriculum in this repository or copy agricultural operational registers into the engineering repository. A lesson learned in agriculture may be generalised and recorded in the engineering repository, with a link back to the relevant agricultural evidence. An engineering method applied to agriculture should be described in the engineering repository and its agricultural adoption/result recorded here.
+
+### 22.2 Public identity and distribution
+
+**Agricultural Intelligence Network** is the public-facing identity of this agricultural programme. Facebook and LinkedIn are the initial public distribution and audience-development channels. The editorial approach is investigative and intelligence-led, with posts as the initial default. Reports, maps, diagrams, charts, photographs and videos may be used when they add value; video is optional, not a current requirement.
+
+Social channels distribute selected research and can surface potential contributors, questions and leads. They are not the canonical evidence register, do not replace investigation and verification, and do not grant unrestricted access to platform data. Publication links and useful audience contributions should be recorded in the relevant agricultural investigation/evidence records when appropriate.
+
+### 22.3 Maturity boundary
+
+The existence of the two repositories, a scheduled brief or public social channels does not prove that a complete autonomous agentic platform, integrated data pipeline, social listening service or automated publishing system has been implemented. Each capability must be designed, authorised, tested and evidenced before it is described as operational.
+
+See the engineering repository's [relationship and operating guide](https://github.com/rotji/Agentic-AI-engineering/blob/main/docs/AGRICULTURAL_INTELLIGENCE_ENGINEERING_RELATIONSHIP.md) for the shared learning-to-application method and maintenance rules.
