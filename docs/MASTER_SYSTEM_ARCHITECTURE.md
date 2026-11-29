@@ -333,3 +333,33 @@ Apply proportionate safeguards when collecting, storing, analysing, sharing or p
 - Treat information supplied by third-party platforms and automated systems as claims requiring source and quality assessment, not as verified reality merely because it was returned by a tool.
 
 These safeguards apply to producer and facility mapping, market observations, stakeholder contacts, platform integrations and future data-sharing arrangements. The depth of review should reflect the sensitivity and consequences of the information or connection.
+
+
+## 21. Public intelligence, social distribution and audience development
+
+**Decision date:** 29 November 2026  
+**Status:** Approved direction
+
+The project now has an explicit public engagement and distribution layer. This is an extension of the intelligence ecosystem, not a replacement for its research mission.
+
+### 21.1 Separation of responsibilities
+
+- **Agricultural Intelligence Ecosystem:** underlying research, evidence, investigations, analysis, opportunity discovery, decision support and durable operational records.
+- **Agricultural Intelligence Network:** public-facing identity and editorial channel for communicating selected research, developing an informed audience and discovering useful contributors and relationships.
+- **Facebook and LinkedIn:** initial public distribution channels. Facebook supports broad public discovery and participation; LinkedIn supports professional, industry and institutional engagement.
+
+The public layer must remain connected to the underlying research system. Social-media activity is not a substitute for evidence records, investigation histories or validated market information.
+
+### 21.2 Posts-first publishing decision
+
+The initial editorial format is investigative and intelligence posts, supported by maps, diagrams, charts, photographs and other visuals where they add explanatory value. The word *investigation* or *series* refers to connected research and publications; it does not imply a video episode.
+
+Video, documentary features, audio and other formats are optional future methods. Introduce them only when the subject, evidence, audience need and available resources justify the production effort. The project is not video-first.
+
+### 21.3 Research-to-publication connection
+
+A public post should originate from a research question, evidence-backed finding, useful explanation or clearly labelled hypothesis. Where relevant, connect it to an investigation ID and evidence references. Record publication dates and links when available. Responses and comments may generate new leads, but must be verified before being treated as facts or upgraded evidence.
+
+### 21.4 Governance
+
+Use the separate [Public Intelligence and Distribution Strategy](PUBLIC_INTELLIGENCE_AND_DISTRIBUTION_STRATEGY.md) for channel roles, editorial integrity, audience development, publishing workflow and success measures. Do not claim accounts have been created, posts published, audiences reached or partnerships secured until there is evidence of those events.
