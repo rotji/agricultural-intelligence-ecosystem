@@ -34,6 +34,12 @@ The system covers Plateau State, all Nigerian states and the FCT, and relevant i
 12. [Decision and Learning Log](registers/DECISION_AND_LEARNING_LOG.md)
 13. [Evidence Register](evidence/EVIDENCE_REGISTER.md)
 
+14. [Public Intelligence and Distribution Strategy](docs/PUBLIC_INTELLIGENCE_AND_DISTRIBUTION_STRATEGY.md)
+
+## Public engagement direction
+
+The public-facing identity is **Agricultural Intelligence Network**. Facebook and LinkedIn are the initial distribution and audience-development channels. The underlying Agricultural Intelligence Ecosystem remains the research and evidence foundation. Publishing begins with investigative and intelligence posts; video is optional and may be introduced later when justified. See the [Public Intelligence and Distribution Strategy](docs/PUBLIC_INTELLIGENCE_AND_DISTRIBUTION_STRATEGY.md).
+
 ## Repository structure
 
 ```text
